@@ -1,0 +1,36 @@
+.choice {background-color: #fff;
+  font-size: 30px; }
+.selected { outline: 3px solid currentColor; }
+.win { background-color: #0f0; }
+.lose { background-color: #f00; color: #fff; }
+.tie { background-color: #ff0; }
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+.result {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+}
+.subtitle {
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+
+}
+.choices {
+   display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.scoreboard {
+    font-size: 10px;
+}
+.stat {
+    display: flex;
+     justify-content: center;
+     gap: 50px;
+      border-bottom: 2px solid rgb(0, 0, 0);
+}
